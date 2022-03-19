@@ -1,1 +1,1 @@
-[[AspectJ Java version compatibility]]
+Welcome to the AspectJ wiki!
